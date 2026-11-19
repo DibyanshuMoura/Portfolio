@@ -145,7 +145,8 @@ no information.
   scale: a reading column, not a dashboard.
 - The hero uses the same `Container` (gutters inside the cap), so the avatar
   lines up with the section headings below.
-- Top bar: sticky (`top-0`, `z-40`), translucent blurred, `border-border/30`.
+- Top bar: sticky (`top-0`, `z-40`), fully opaque (`bg-background`),
+  `border-border/30`.
 - Hero: `pb-14` (the shell `main` supplies the top gap); one column on mobile,
   `md:grid-cols-[minmax(0,1fr)_2fr]` (`gap-10` / `md:gap-14`) — avatar plate and
   social row + text, the plate sitting in the first third.
@@ -207,7 +208,10 @@ lead the bar was removed on 2026-10-20 and its alphabet spin moved to the hero
 name — the bar now starts where the navigation does. `~/` is the landing page
 itself, labelled `home` for assistive tech; `builds`, `reads`, `watches`, and
 `gear` are routes. `hire.me` is not in the bar — the section is reached by
-scrolling.
+scrolling. The bar is fully opaque (`bg-background`) with no backdrop blur.
+View Transition snapshots do not apply `backdrop-filter`, so a translucent bar
+washed out or turned transparent during the theme reveal; an opaque bar has no
+transparency to lose.
 
 The right edge holds the **theme toggle**: a borderless `1.875rem` target sharing
 `.tech-icon`'s hover and size but not its `0.85` resting opacity — it sits in the

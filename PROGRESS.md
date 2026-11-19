@@ -119,6 +119,26 @@
 
 ## 5. Completed Work
 
+### DONE — 2026-11-19 — Opaque top bar; Next.js security update
+
+- **Request:** the navbar sometimes read as fully transparent, and during a
+  theme switch it became more transparent for a second. Fix that, then run the
+  security upgrade.
+- **Top bar.** Replaced the translucent `bg-background/80 backdrop-blur-sm`
+  header with an opaque `bg-background`. View Transition snapshots do not apply
+  `backdrop-filter`, which is why the bar washed out or turned transparent
+  during the circular reveal; an opaque bar has no transparency to lose. The
+  named `top-bar` view-transition rules were removed with it.
+- **Timing.** The `theme-switching` class still disables the body's 240ms colour
+  transition while snapshots are taken, and is removed on `transition.finished`
+  so the snapshot styling cannot be reverted while the reveal is still running.
+- **Verification.** All five routes returned 200 with no console errors, broken
+  images, or horizontal overflow; `tsc`, ESLint, and `npm run build` pass.
+- **Security.** Next.js and `eslint-config-next` went from 16.4.2 to 16.4.6 for
+  the published advisory, with `experimental.agentUpgrade: "security"` in
+  `next.config.ts`; the version check, `tsc`, ESLint, and build all pass. The
+  dependency update is committed as `3471f84`.
+
 ### DONE — 2026-10-30 — Last.fm now-playing row; playable; album art; then the play machinery came off
 
 - **Request:** add a currently/last-listening display to the landing page; make

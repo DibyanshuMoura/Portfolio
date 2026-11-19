@@ -21,7 +21,7 @@ const NAV: readonly NavItem[] = [
 
 export function TopBar({ active }: { active?: PageKey } = {}) {
   return (
-    <header className="sticky top-0 z-40 border-b border-border/30 bg-background/80 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-border/30 bg-background">
       <Container className="flex flex-wrap items-center justify-between gap-x-2.5 gap-y-1 py-4 sm:gap-x-3">
         <nav
           aria-label="Primary"

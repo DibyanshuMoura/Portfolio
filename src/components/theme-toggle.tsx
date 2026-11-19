@@ -17,10 +17,6 @@ function playClick() {
   void clickSound.play().catch(() => {});
 }
 
-function afterPaint(callback: () => void) {
-  requestAnimationFrame(() => requestAnimationFrame(callback));
-}
-
 function applyTheme(theme: Theme) {
   document.documentElement.dataset.theme = theme;
 
@@ -62,15 +58,11 @@ function applyTransitionedTheme(
   const id = ++themeTransitionId;
   root.classList.add("theme-switching");
 
-  const start = () => {
-    const transition = document.startViewTransition(() => applyTheme(theme));
-    const finish = () => {
-      if (id === themeTransitionId) root.classList.remove("theme-switching");
-    };
-    void transition.ready.then(finish, finish);
+  const transition = document.startViewTransition(() => applyTheme(theme));
+  const finish = () => {
+    if (id === themeTransitionId) root.classList.remove("theme-switching");
   };
-
-  afterPaint(start);
+  void transition.finished.then(finish, finish);
 }
 
 export function ThemeToggle() {
