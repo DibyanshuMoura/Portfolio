@@ -1,79 +1,47 @@
-import { TechIcons } from "@/components/tech-icons";
 import type { Project } from "@/lib/projects";
+import { ArrowRightIcon } from "@/components/icons";
 
-export function ProjectCard({
-  project,
-  index,
-}: {
-  project: Project;
-  index: number;
-}) {
+export function ProjectCard({ project }: { project: Project }) {
   const live = project.links.find((link) =>
     link.label.toLowerCase().includes("live"),
   );
-  const repoLinks = project.links.filter((link) => link !== live);
+  const primary = live ?? project.links[0];
 
   return (
-    <article
-      className="panel animate-rise flex flex-col overflow-hidden"
-      style={{ animationDelay: `${(index + 1) * 90}ms` }}
+    <a
+      id={project.slug}
+      href={primary.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${project.name} — ${live ? "Live demo" : primary.label}`}
+      className="group/card raised-card flex h-full flex-col rounded-xl bg-card p-1.5 no-underline transition-shadow duration-150 ease-out"
     >
-      {project.image ? (
-        <div className="border-b border-border bg-card">
+      <div className="relative aspect-video overflow-hidden rounded-[calc(var(--radius-xl)-0.375rem)] bg-muted after:pointer-events-none after:absolute after:inset-0 after:rounded-[inherit] after:outline-1 after:-outline-offset-1 after:outline-black/10 dark:after:outline-white/10">
+        {project.image ? (
           <img
             src={project.image.src}
             alt={project.imageAlt ?? ""}
             width={project.image.width}
             height={project.image.height}
-            className="aspect-video w-full object-cover"
+            loading="lazy"
+            decoding="async"
+            className="absolute inset-0 size-full object-cover object-top transition-transform duration-300 ease-out group-hover/card:scale-[1.02]"
           />
-        </div>
-      ) : (
-        <div
-          aria-hidden
-          className="aspect-video w-full border-b border-border bg-card"
-        />
-      )}
-
-      <div className="flex flex-col gap-3 p-5">
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h3 className="text-base font-bold leading-tight text-foreground normal-case">
+        ) : null}
+      </div>
+      <div className="flex flex-1 flex-col gap-1.5 px-1.5 pt-2.5 pb-1">
+        <div className="flex items-baseline justify-between gap-3">
+          <h3 className="text-base font-semibold leading-tight text-balance text-primary">
             {project.name}
           </h3>
-          {live ? (
-            <a
-              href={live.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-xs text-muted-foreground transition-colors duration-150 hover:text-terminal"
-            >
-              live
-            </a>
-          ) : (
-            <span className="text-xs text-muted-foreground">unhosted</span>
-          )}
         </div>
-
-        <p className="prose text-[0.8125rem] leading-relaxed text-muted-foreground">
+        <p className="line-clamp-2 text-xs text-pretty text-secondary sm:text-sm">
           {project.tagline}
         </p>
-
-        <TechIcons items={project.stack} className="mt-1" />
-
-        <div className="mt-auto flex flex-wrap items-center gap-4 pt-2 text-xs">
-          {repoLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="link"
-            >
-              {link.label}
-            </a>
-          ))}
+        <div className="mt-auto flex items-center justify-end gap-3 pt-1.5">
+          <ArrowRightIcon className="size-4 shrink-0 text-muted-foreground opacity-0 transition-[opacity,translate] duration-150 ease-out group-hover/card:translate-x-0.5 group-hover/card:opacity-100" />
         </div>
       </div>
-    </article>
+    </a>
   );
 }

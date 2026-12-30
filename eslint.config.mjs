@@ -7,11 +7,10 @@ const eslintConfig = defineConfig([
   ...nextTs,
   {
     files: [
-      "src/components/avatar.tsx",
-      "src/components/book-grid.tsx",
+      "src/app/page.tsx",
+      "src/components/boop-avatar.tsx",
       "src/components/project-card.tsx",
       "src/components/setup-carousel.tsx",
-      "src/components/watch-grid.tsx",
       "src/components/now-playing.tsx",
     ],
     rules: {

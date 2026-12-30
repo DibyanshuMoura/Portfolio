@@ -3,7 +3,7 @@
 ## 1. Identity
 
 - Name: Dibyanshu Moura
-- Current role: Student and aspiring data scientist (primary interest: AI/ML)
+- Current role: Engineer (primary interest: AI/ML)
 - Location: India
 - GitHub: https://github.com/DibyanshuMoura
 - LinkedIn: https://www.linkedin.com/in/dibyanshu-moura-213170325
@@ -13,7 +13,7 @@ Use this information as the initial profile. Verify contact details before publi
 
 ## 2. Professional Positioning
 
-I am a student and developer who builds practical software applications while improving my programming fundamentals and engineering skills.
+I am an engineer who builds practical software applications while improving my programming fundamentals and engineering skills.
 
 My main interest is AI and machine learning, and my goal is to work as a data scientist. The portfolio should lead with that direction while staying honest about it: my applied AI work so far is LLM and Gemini integration inside web applications, not research, modelling, or data-science work at scale.
 
@@ -135,46 +135,31 @@ Portfolio guidance:
 - Explain AI functionality separately from deterministic analysis.
 - Do not invent user counts, performance metrics, or claims about production usage.
 
-### Lost & Found Management System
+### Reclaim — Accountless Lost & Found
 
-Repository: No dedicated repository. (Verified 2026-10-18: the resume's "Code"
-link for this project points to the GitHub profile, not a project repository.)
+Repository: https://github.com/DibyanshuMoura/Reclaim
 
-Live demo: None. The project is not hosted.
+Live demo: https://reclaim-items.vercel.app
 
-A full-stack application designed to connect people who have lost items with people who have found them through AI-assisted item matching and automated email notifications.
-
-The system has two main workflows.
-
-Lost item workflow:
-- Accepts a textual description.
-- Stores the report.
-- Sends an email confirmation.
-
-Found item workflow:
-- Accepts an image upload.
-- Uses Multer for file handling.
-- Uses Gemini AI to extract relevant item properties.
-- Matches extracted properties against lost-item records.
-- Sends emails to relevant contacts when a match is identified.
+Reclaim connects people who lost something with the people who found it without accounts. The finder uploads one photo, a vision model extracts the visible attributes, a weighted deterministic engine matches the two reports, and contact details exchange only after both sides confirm. Private links use one-time tokens shown exactly once; only their SHA-256 hashes are stored.
 
 Technologies:
 
-- MongoDB
+- JavaScript
 - Express.js
-- React.js
 - Node.js
-- Multer
-- Gemini AI
+- MongoDB
+- Gemini AI (REST)
 - Nodemailer
 
 Portfolio guidance:
 
-- Explain the complete reporting and matching workflow.
-- Show how the frontend, backend, database, AI service, and email system interact.
-- Describe the actual matching mechanism based on the source code.
-- Do not claim guaranteed matching accuracy or successful real-world recovery without evidence.
-- Link to a live demo only if one exists and has been verified.
+- Make the live demo and source repository easy to find.
+- Explain the problem the project addresses.
+- Show actual interface screenshots or demonstrations where available.
+- Describe the architecture and data flow using the real implementation.
+- Highlight interesting engineering decisions and challenges.
+- Do not invent user counts, performance metrics, or claims about production usage.
 
 ## 5. Education
 
@@ -258,14 +243,17 @@ Demonstrate transferable skills through real work. Do not invent employment, int
 - LinkedIn: https://www.linkedin.com/in/dibyanshu-moura-213170325
 - DevLens repository: https://github.com/DibyanshuMoura/DevLens
 - DevLens demo: https://devlensai.vercel.app
+- Reclaim repository: https://github.com/DibyanshuMoura/Reclaim
+- Reclaim demo: https://reclaim-items.vercel.app
 
 Verify contact information and links before publication.
 
 **Checked 2026-10-18:** every link above returns HTTP 200 except the LinkedIn
 profile, which answers 999 — LinkedIn's standard block for automated requests — so
 that one is carried over from the resume and has not been machine-verified. The
-email address is the same one the contact form composes to; it is the only mail
-target on the site.
+email address is shown and copied in the home hero, and it is the only mail
+target on the site (the `POST /api/contact` endpoint delivers to the same
+mailbox).
 
 ## 10. Accuracy Rules
 

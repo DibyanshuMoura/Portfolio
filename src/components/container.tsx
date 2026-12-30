@@ -6,7 +6,7 @@ export function Container({
   children: React.ReactNode;
 }) {
   return (
-    <div className={`mx-auto w-full max-w-[35rem] px-5 sm:px-8 ${className}`}>
+    <div className={`container mx-auto max-w-2xl px-4 ${className}`}>
       {children}
     </div>
   );

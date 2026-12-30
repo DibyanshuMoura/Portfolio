@@ -3,14 +3,15 @@
 ## Architecture: Frontend Portfolio
 
 This project is a personal portfolio website whose pages are all prerendered. It
-has **one** server-side part, added on request on 2026-10-19: `POST /api/contact`,
-which sends the contact form's mail with Nodemailer (`src/lib/mail.ts`, set up in
-`.env.example`).
+has **two** route handlers in `src/app/api/`: `POST /api/contact`, which sends
+mail with Nodemailer (`src/lib/mail.ts`, set up in `.env.example`), and
+`GET /api/now-playing`, which backs the home page's listening row from Last.fm
+(`src/lib/lastfm.ts`).
 
 ### Requirements
 
 - Use the existing frontend framework and architecture.
-- Do not create a backend server, database, authentication system, or custom API for the portfolio. **Sole exception: the contact form's mail endpoint.** The request was to send the message "from the site itself" instead of handing it to the visitor's mail client, and that cannot be done without a server, so it is introduced here rather than quietly. It holds no state, touches no database, and every page remains statically prerendered and deployable to Vercel on its own.
+- Do not create a backend server, database, authentication system, or custom API for the portfolio. **The only server-side parts are the two route handlers above** (`POST /api/contact` for mail and `GET /api/now-playing` for the Last.fm row). They hold no database and every page remains statically prerendered and deployable to Vercel on its own.
 - Do not introduce Express.js, MongoDB, or other backend infrastructure solely for the portfolio.
 - Use client-side functionality and browser APIs where appropriate.
 - Use external links to showcase projects, source repositories, and live deployments.

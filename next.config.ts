@@ -7,6 +7,12 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: "security",
   },
+  async redirects() {
+    return [
+      { source: "/reads", destination: "/activity", permanent: true },
+      { source: "/watches", destination: "/activity", permanent: true },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

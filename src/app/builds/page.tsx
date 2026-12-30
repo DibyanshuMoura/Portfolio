@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/container";
-
+import { Footer } from "@/components/footer";
 import { ProjectCard } from "@/components/project-card";
-import { SectionHeading } from "@/components/section-heading";
 import { TopBar } from "@/components/top-bar";
 import { projects } from "@/lib/projects";
 
@@ -14,26 +13,33 @@ export const metadata: Metadata = {
 
 export default function BuildsPage() {
   return (
-    <div className="flex min-h-screen flex-col">
+    <>
       <TopBar active="builds" />
 
-      <main className="flex-1 pt-8 pb-6">
+      <main id="main" className="flex-1">
         <Container>
-          <div className="animate-rise">
-            <SectionHeading file="builds.md" />
-          </div>
+          <section className="space-y-8 pt-8">
+            <div className="animate-in-up">
+              <h1 className="text-2xl font-bold">Builds</h1>
+              <p className="text-secondary text-xs md:text-base">
+                Things I have built.
+              </p>
+            </div>
 
-          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
-            {projects.map((project, index) => (
-              <ProjectCard
-                key={project.slug}
-                project={project}
-                index={index}
-              />
-            ))}
-          </div>
+            <h2 className="sr-only">Projects</h2>
+            <div
+              className="animate-in-up grid gap-3 sm:grid-cols-2"
+              style={{ animationDelay: "0.05s" }}
+            >
+              {projects.map((project) => (
+                <ProjectCard key={project.slug} project={project} />
+              ))}
+            </div>
+          </section>
         </Container>
       </main>
-    </div>
+
+      <Footer />
+    </>
   );
 }

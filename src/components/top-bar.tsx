@@ -1,54 +1,67 @@
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { site } from "@/lib/site";
 
-type PageKey = "home" | "builds" | "reads" | "watches" | "gear";
+type PageKey = "home" | "builds" | "activity" | "gear";
 
-type NavItem = {
+const NAV: readonly {
   href: string;
   label: string;
   page?: PageKey;
-  ariaLabel?: string;
-};
-
-const NAV: readonly NavItem[] = [
-  { href: "/", label: "~/", page: "home", ariaLabel: "home" },
-  { href: "/builds", label: "builds", page: "builds" },
-  { href: "/reads", label: "reads", page: "reads" },
-  { href: "/watches", label: "watches", page: "watches" },
-  { href: "/gear", label: "gear", page: "gear" },
+  external?: boolean;
+}[] = [
+  { href: "/", label: "Home", page: "home" },
+  { href: "/builds", label: "Builds", page: "builds" },
+  { href: "/activity", label: "Activity", page: "activity" },
+  { href: "/gear", label: "Gear", page: "gear" },
+  { href: site.resume, label: "Resume", external: true },
 ];
 
 export function TopBar({ active }: { active?: PageKey } = {}) {
   return (
-    <header className="sticky top-0 z-40 border-b border-border/30 bg-background">
-      <Container className="flex flex-wrap items-center justify-between gap-x-2.5 gap-y-1 py-4 sm:gap-x-3">
+    <header
+      data-site-chrome=""
+      style={{ viewTransitionName: "site-header" }}
+      className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-backdrop-filter:bg-background/60"
+    >
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-background focus:px-3 focus:py-2 focus:text-sm"
+      >
+        Skip to content
+      </a>
+      <Container className="flex h-14 items-center justify-between">
         <nav
-          aria-label="Primary"
-          className="flex min-w-0 flex-1 items-center gap-x-2.5 gap-y-1 sm:gap-x-4"
+          aria-label="Main"
+          className="flex items-center gap-6 text-sm font-medium"
         >
-          <ul className="flex flex-wrap items-center gap-x-2.5 gap-y-1 sm:gap-x-4">
-            {NAV.map((item) => {
-              const isActive = item.page === active;
-
-              return (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    aria-label={item.ariaLabel}
-                    aria-current={isActive ? "page" : undefined}
-                    className={`inline-block -my-2.5 py-2.5 text-sm transition-colors duration-150 hover:text-terminal ${
-                      isActive ? "text-terminal" : "text-muted-foreground"
-                    }`}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
+          {NAV.map((item) =>
+            item.external ? (
+              <a
+                key={item.href}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-secondary transition-colors"
+              >
+                {item.label}
+              </a>
+            ) : (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={active === item.page ? "page" : undefined}
+                className="text-secondary transition-colors"
+              >
+                {item.label}
+              </Link>
+            ),
+          )}
         </nav>
-        <ThemeToggle />
+        <div className="flex items-center gap-1">
+          <ThemeToggle />
+        </div>
       </Container>
     </header>
   );

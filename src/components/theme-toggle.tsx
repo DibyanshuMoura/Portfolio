@@ -1,24 +1,16 @@
 "use client";
 
-import type { MouseEvent } from "react";
-
-let clickSound: HTMLAudioElement | null = null;
-let themeTransitionId = 0;
+import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
+import { MoonIcon, SunIcon } from "@/components/icons";
+import { TooltipBubble } from "@/components/tooltip-bubble";
 
 type Theme = "light" | "dark";
 
-function playClick() {
-  if (!clickSound) {
-    clickSound = new Audio("/sfx/theme-click.mp3");
-    clickSound.preload = "auto";
-    clickSound.volume = 1;
-  }
-  clickSound.currentTime = 0;
-  void clickSound.play().catch(() => {});
-}
-
 function applyTheme(theme: Theme) {
-  document.documentElement.dataset.theme = theme;
+  const root = document.documentElement;
+  root.classList.remove("light", "dark");
+  root.classList.add(theme);
+  root.style.colorScheme = theme;
 
   try {
     localStorage.setItem("theme", theme);
@@ -26,89 +18,76 @@ function applyTheme(theme: Theme) {
 
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) {
-    meta.setAttribute("content", theme === "light" ? "#fafafa" : "#0a0a0a");
+    meta.setAttribute("content", theme === "dark" ? "#100f0f" : "#f9f9f9");
   }
 }
 
-function applyTransitionedTheme(
-  theme: Theme,
-  origin: { x: number; y: number },
-) {
-  const root = document.documentElement;
-  const supportsViewTransition = typeof document.startViewTransition === "function";
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function isEditable(target: EventTarget | null) {
+  if (!(target instanceof HTMLElement)) return false;
+  if (target.isContentEditable) return true;
+  return ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName);
+}
 
-  if (!supportsViewTransition || reducedMotion) {
-    applyTheme(theme);
-    return;
-  }
+function subscribe(callback: () => void) {
+  const observer = new MutationObserver(callback);
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["class"],
+  });
+  return () => observer.disconnect();
+}
 
-  const { x, y } = origin;
-  const maxRadius = Math.ceil(
-    Math.hypot(
-      Math.max(x, window.innerWidth - x),
-      Math.max(y, window.innerHeight - y),
-    ),
-  );
-
-  root.style.setProperty("--theme-reveal-x", `${Math.round(x)}px`);
-  root.style.setProperty("--theme-reveal-y", `${Math.round(y)}px`);
-  root.style.setProperty("--theme-reveal-max", `${maxRadius + 2}px`);
-
-  const id = ++themeTransitionId;
-  root.classList.add("theme-switching");
-
-  const transition = document.startViewTransition(() => applyTheme(theme));
-  const finish = () => {
-    if (id === themeTransitionId) root.classList.remove("theme-switching");
-  };
-  void transition.finished.then(finish, finish);
+function getThemeSnapshot(): Theme {
+  return document.documentElement.classList.contains("dark") ? "dark" : "light";
 }
 
 export function ThemeToggle() {
-  function toggle(event: MouseEvent<HTMLButtonElement>) {
-    playClick();
-    const root = document.documentElement;
-    const next: Theme = root.dataset.theme === "light" ? "dark" : "light";
-    const box = event.currentTarget.getBoundingClientRect();
-    applyTransitionedTheme(next, {
-      x: box.left + box.width / 2,
-      y: box.top + box.height / 2,
-    });
-  }
+  const theme = useSyncExternalStore(subscribe, getThemeSnapshot, () => "light");
+  const [hovered, setHovered] = useState(false);
+
+  const toggle = useCallback(() => {
+    const next: Theme = getThemeSnapshot() === "dark" ? "light" : "dark";
+    applyTheme(next);
+  }, []);
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (
+        event.defaultPrevented ||
+        event.repeat ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.altKey ||
+        isEditable(event.target) ||
+        event.key.toLowerCase() !== "d"
+      ) {
+        return;
+      }
+      event.preventDefault();
+      toggle();
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [toggle]);
+
+  const label = theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
 
   return (
     <button
       type="button"
       onClick={toggle}
-      aria-label="toggle theme"
-      title="toggle theme"
-      className="theme-toggle tech-icon cursor-pointer text-muted-foreground"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onFocus={() => setHovered(true)}
+      onBlur={() => setHovered(false)}
+      aria-label={label}
+      data-state={hovered ? "delayed-open" : "closed"}
+      data-slot="tooltip-trigger"
+      className="navbar-theme-toggle group relative inline-flex size-8 cursor-pointer items-center justify-center rounded-md text-foreground transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
     >
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.75"
-        strokeLinecap="round"
-        className="icon-sun size-4"
-      >
-        <circle cx="12" cy="12" r="4" />
-        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-      </svg>
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.75"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="icon-moon size-4"
-      >
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-      </svg>
+      <SunIcon className="absolute size-4 opacity-0 scale-50 transition-[opacity,transform] duration-200 ease-out dark:opacity-100 dark:scale-100" />
+      <MoonIcon className="absolute size-4 opacity-100 scale-100 transition-[opacity,transform] duration-200 ease-out dark:opacity-0 dark:scale-50" />
+      {hovered ? <TooltipBubble label="Toggle mode (D)" side="bottom" /> : null}
     </button>
   );
 }
