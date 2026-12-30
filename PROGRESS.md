@@ -57,7 +57,8 @@ browser against the live site.
 
 **Layout and type**
 - Switched to Hanken Grotesk and the ramx.in token set (light/dark palettes).
-- Container is `max-w-2xl px-4`; header `h-14` sticky translucent with blur;
+- Container is `max-w-3xl px-4`; root font size is 17 px (rem-based type and
+  spacing scale about 6% up); header `h-14` sticky translucent with blur;
   footer `py-12` with a bottom gradient overlay.
 - Home: `space-y-10 pt-8 pb-16` (64 px gap before the footer). Hero shows the
   pixel avatar, name, "Engineer · AI/ML", copy-email, intro, now playing and
