@@ -30,15 +30,15 @@ export type SetupShot = {
 export const setupShots: readonly SetupShot[] = [
   {
     image: desktopBackground,
-    alt: "The desktop on its own: a foggy forest wallpaper, with only the status bar across the bottom.",
+    alt: "Omarchy Linux desktop with a dark abstract wallpaper and a status bar along the bottom showing workspaces, date, weather, and system tray.",
   },
   {
     image: desktopLauncher,
-    alt: "The application launcher open over the same wallpaper, listing Files, Zen Browser, Visual Studio Code, Neovim and Foot.",
+    alt: "Omarchy menu open over the dark wallpaper, listing Apps, Appearance, Trigger, Setup, Install, Remove, Update, Learn, and System.",
   },
   {
     image: desktopWorkspace,
-    alt: "fastfetch running in foot, with the LazyVim start screen open in Neovim beside it.",
+    alt: "LazyVim start screen in Neovim, listing Find File, New File, Projects, Find Text, Recent Files, and Config.",
   },
 ];
 
@@ -65,7 +65,17 @@ export const gear: readonly GearGroup[] = [
     entries: [
       {
         label: "os",
-        values: [{ text: "Arch Linux", href: "https://archlinux.org" }],
+        values: [
+          { text: "Omarchy Linux", href: "https://omarchy.org" },
+          {
+            text: "Windows 11",
+            href: "https://www.microsoft.com/windows/windows-11",
+          },
+        ],
+      },
+      {
+        label: "dual boot",
+        values: [{ text: "Omarchy Linux + Windows 11" }],
       },
       {
         label: "compositor",
@@ -88,7 +98,10 @@ export const gear: readonly GearGroup[] = [
       },
       {
         label: "browser",
-        values: [{ text: "Zen Browser", href: "https://zen-browser.app" }],
+        values: [
+          { text: "Zen Browser", href: "https://zen-browser.app" },
+          { text: "Helium Browser (Windows)", href: "https://helium.computer" },
+        ],
       },
       {
         label: "containers",

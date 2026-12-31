@@ -279,12 +279,12 @@ Use DESIGN.md for visual decisions and AGENT.md for implementation rules.
 
 The goal is to present a credible, technically curious developer whose work demonstrates their abilities.
 
-## 12. Stack and Setup (verified 2026-10-18)
+## 12. Stack and Setup (updated 2026-12-31)
 
-Facts about the machine and the tools I actually use. Every external link listed
-here was checked for a successful response before being added, and the hardware
-values were read from the machine rather than assumed. **The owner confirmed
-this list as the PC to present on 2026-10-18.**
+Facts about the machine and the tools I actually use. Hardware was verified
+from the machine on 2026-10-18; the owner confirmed the dual-boot OS and
+browser update on 2026-12-31. Every external link was checked for a successful
+response before being added.
 
 ### Hardware
 
@@ -297,12 +297,12 @@ this list as the PC to present on 2026-10-18.**
 
 ### Software
 
-- OS: Arch Linux
+- OS: Omarchy Linux and Windows 11 (dual boot)
 - Compositor: Hyprland (Wayland)
 - Terminal: foot
 - Shell: bash
 - Editors: Neovim, VS Code
-- Browser: Zen Browser
+- Browser: Zen Browser (Linux), Helium Browser (Windows)
 - Containers: Docker
 - Version control: Git
 - Runtime: Node.js

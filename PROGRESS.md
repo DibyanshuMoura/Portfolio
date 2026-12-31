@@ -39,6 +39,19 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Refresh Gear setup screenshots and software
+
+- **Screenshots:** replaced `desktop-background.webp`, `desktop-launcher.webp`,
+  and `desktop-workspace.webp` with the three new captures from
+  `~/Pictures/Screenshots` (oldest first, latest second, remaining third) and
+  updated the alt text to describe the Omarchy desktop, Omarchy menu, and
+  LazyVim start screen.
+- **Gear data:** OS is now Omarchy Linux and Windows 11 in a dual-boot setup
+  (explicit “dual boot” row); browser lists Zen Browser and Helium Browser
+  (Windows). Updated `PROFILE.md` setup facts to match.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  `/gear` screenshot/carousel check.
+
 ### DONE — 2026-12-31 — Update home intro
 
 - **Home intro:** updated `site.intro` to “I like turning ideas into working
