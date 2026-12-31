@@ -13,7 +13,7 @@ This is a personal portfolio, not a resume converted into a website.
   Prefetching), React 19.3.0, TypeScript 5.
 - Styling: Tailwind CSS v4 through `@tailwindcss/turbopack`; tokens in
   `src/app/globals.css`.
-- Pages: `/`, `/builds`, `/activity`, `/gear`. All statically prerendered.
+- Pages: `/`, `/projects`, `/activity`, `/gear`. All statically prerendered.
   `/reads` and `/watches` permanently redirect to `/activity` in
   `next.config.ts`.
 - Endpoint:
@@ -38,6 +38,14 @@ This is a personal portfolio, not a resume converted into a website.
   the committed redesign.
 
 ## 3. Completed Work
+
+### DONE — 2026-12-31 — Rename Builds to Projects
+
+- **Rename:** route `/builds` is now `/projects` (`src/app/projects/page.tsx`).
+  Nav label, footer link, page title and heading, metadata description, and the
+  home button (“Show all projects”) now say “Projects”.
+- **Verified:** live dev server: `/projects` returns 200 with title
+  “Projects - Dibyanshu Moura”, `/builds` returns 404.
 
 ### DONE — 2026-12-31 — Home sections load-animate, hero stays static
 

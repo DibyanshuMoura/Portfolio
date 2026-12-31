@@ -3,7 +3,7 @@ import { Container } from "@/components/container";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { site } from "@/lib/site";
 
-type PageKey = "home" | "builds" | "activity" | "gear";
+type PageKey = "home" | "projects" | "activity" | "gear";
 
 const NAV: readonly {
   href: string;
@@ -12,7 +12,7 @@ const NAV: readonly {
   external?: boolean;
 }[] = [
   { href: "/", label: "Home", page: "home" },
-  { href: "/builds", label: "Builds", page: "builds" },
+  { href: "/projects", label: "Projects", page: "projects" },
   { href: site.resume, label: "Resume", external: true },
 ];
 

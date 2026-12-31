@@ -66,8 +66,8 @@ export default function Home() {
                 className="animate-in-up flex justify-center pt-2"
                 style={{ animationDelay: "0.1s" }}
               >
-                <Link href="/builds" className={OUTLINE_BUTTON}>
-                  Show all builds
+                <Link href="/projects" className={OUTLINE_BUTTON}>
+                  Show all projects
                 </Link>
               </div>
             </section>

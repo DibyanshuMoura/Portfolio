@@ -14,7 +14,7 @@ const NAV_LINKS: readonly {
   external?: boolean;
 }[] = [
   { href: "/", label: "Home" },
-  { href: "/builds", label: "Builds" },
+  { href: "/projects", label: "Projects" },
   { href: "/activity", label: "Activity" },
   { href: "/gear", label: "Gear" },
   { href: site.resume, label: "Resume", external: true },

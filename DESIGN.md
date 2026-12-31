@@ -104,7 +104,7 @@ ramx.in.
 ### Top bar (`TopBar`)
 
 Sticky header with skip link (`Skip to content` → `#main`). Left: nav links
-Home, Builds, Resume. Active page link gets `aria-current="page"`. Right:
+Home, Projects, Resume. Active page link gets `aria-current="page"`. Right:
 `ThemeToggle`. Links use `gap-5 text-xs` on phones and `gap-6 text-sm` from
 `sm` (monospace is wider, so this keeps the nav and toggle on one line down to
 320 px), `text-secondary transition-colors` with no hover colour change. Gains
@@ -203,8 +203,8 @@ check, chevrons, monitor, terminal, link, sun, moon). Every icon accepts
 
 | Route | Title | Notes |
 | --- | --- | --- |
-| `/` | (default) | Top bar, hero (avatar, name, “Engineer · AI/ML”, copy email, intro, social links), Projects grid + “Show all builds” button, Development (Gear link card), Personal (Activity link card), footer. |
-| `/builds` | Builds | Project list from `src/lib/projects.ts`. |
+| `/` | (default) | Top bar, hero (avatar, name, “Engineer · AI/ML”, copy email, intro, social links), Projects grid + “Show all projects” button, Development (Gear link card), Personal (Activity link card), footer. |
+| `/projects` | Projects | Project list from `src/lib/projects.ts`. |
 | `/activity` | Activity | Books, films, and series lists with filters if present; see `ActivityList`. |
 | `/gear` | Gear | Setup carousel and hardware/software lists from `src/lib/gear.ts`. |
 | `/reads`, `/watches` | — | Permanent redirects to `/activity` (`next.config.ts`). |

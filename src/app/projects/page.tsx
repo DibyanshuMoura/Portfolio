@@ -6,21 +6,21 @@ import { TopBar } from "@/components/top-bar";
 import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
-  title: "Builds",
+  title: "Projects",
   description:
-    "Builds by Dibyanshu Moura — a GitHub analytics platform and an accountless lost-and-found engine where AI reads found-item photos and both sides confirm matches.",
+    "Projects by Dibyanshu Moura — a GitHub analytics platform and an accountless lost-and-found engine where AI reads found-item photos and both sides confirm matches.",
 };
 
-export default function BuildsPage() {
+export default function ProjectsPage() {
   return (
     <>
-      <TopBar active="builds" />
+      <TopBar active="projects" />
 
       <main id="main" className="flex-1">
         <Container>
           <section className="space-y-8 pt-8 pb-12">
             <div className="animate-in-up">
-              <h1 className="text-2xl font-bold">Builds</h1>
+              <h1 className="text-2xl font-bold">Projects</h1>
               <p className="text-secondary text-xs md:text-base">
                 Things I have built.
               </p>
