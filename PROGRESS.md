@@ -16,21 +16,17 @@ This is a personal portfolio, not a resume converted into a website.
 - Pages: `/`, `/builds`, `/activity`, `/gear`. All statically prerendered.
   `/reads` and `/watches` permanently redirect to `/activity` in
   `next.config.ts`.
-- Endpoints (same paths and contracts as before the redesign):
+- Endpoint:
   - `POST /api/contact` — Nodemailer over SMTP, same validation, limits,
     honeypot, rate limit, and response shape.
-  - `GET /api/now-playing` — cached Last.fm now-playing JSON with
-    `cache-control: no-store`.
 - Content sources: `PROFILE.md` and `src/lib/*` (`site`, `projects`, `gear`,
-  `reads`, `watches`, `lastfm`, `mail`).
+  `reads`, `watches`, `mail`).
 - Assets: `Assets/profile-pixel.svg` (vector pixel-art avatar built from the
   Downloads `avatar_sharp_64.svg`, transparent background, 256×256 grid),
   `Assets/Projects/*.webp`, `Assets/Screenshots/*.webp`, `public/resume.pdf`,
-  `public/spotify.svg`, self-hosted subsetted JetBrains Mono Nerd Font woff2
-  files in `src/app/fonts/`.
+  self-hosted subsetted JetBrains Mono Nerd Font woff2 files in `src/app/fonts/`.
 - Environment: `.env` (git-ignored) holds `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`,
-  `SMTP_PASS`, `MAIL_FROM`, `MAIL_TO`, `LASTFM_API_KEY`, `LASTFM_USER`.
-  `.env.example` documents all names.
+  `SMTP_PASS`, `MAIL_FROM`, `MAIL_TO`. `.env.example` documents all names.
 - README.md: intentionally absent (removed by the owner in commit `1fe47d5`).
   Setup and design live in `DESIGN.md`, `AGENT.md`, and this file.
 - Checks: `npx tsc --noEmit` pass, `npm run lint` pass (0 errors, 0
@@ -38,10 +34,26 @@ This is a personal portfolio, not a resume converted into a website.
   dark, 1280 px and 320/360/375/390 px): JetBrains Mono Nerd Font loaded,
   no horizontal overflow, no console errors on `/`, `/builds`, `/activity`,
   `/gear`.
-- Git: working tree has uncommitted font + avatar changes on top of the
-  committed redesign; nothing pushed.
+- Git: working tree has uncommitted avatar, nav, and cleanup changes on top of
+  the committed redesign.
 
 ## 3. Completed Work
+
+### DONE — 2026-12-31 — Remove listening row and social email icon
+
+- **Listening removed:** Last.fm API access now requires a paid Pro
+  subscription, so the home-page listening row was removed along with its
+  supporting files (`now-playing.tsx`, `lib/lastfm.ts`,
+  `api/now-playing/route.ts`, `public/spotify.svg`), `.env.local`, and the
+  Last.fm environment variables in `.env.example`. Home now shows intro →
+  social links directly.
+- **Social links:** removed the Email icon from the homepage social row; it
+  now shows X, LinkedIn, and GitHub. The hero copy-email control and footer
+  Connect email link remain.
+- **Docs:** updated `DESIGN.md`, `AGENT.md`, and this file to reflect the
+  single `POST /api/contact` route handler.
+- **Verified:** `tsc --noEmit`, `eslint`, `next build`, headless Chromium home
+  page check.
 
 ### DONE — 2026-12-31 — Simplified nav and wider mobile gap
 
@@ -171,12 +183,9 @@ browser against the live site.
   experience expanders, cat variant picker) are not part of this site.
 - `POST /api/contact` requires the `SMTP_*` variables in the deployment
   environment; without them it returns 503.
-- `GET /api/now-playing` / the home listening row require `LASTFM_API_KEY` and
-  `LASTFM_USER`; without them the row shows "Listening is unavailable right
-  now."
 
 ## 5. Next Tasks
 
 1. Review the full diff (`git status`, `git diff`) and commit the changes.
 2. Push to the remote once the owner confirms.
-3. Optional: configure Vercel environment variables for SMTP and Last.fm.
+3. Optional: configure Vercel environment variables for SMTP.

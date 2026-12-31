@@ -132,10 +132,10 @@ social links (side top) and the theme toggle (side bottom).
 
 ### Social links (`SocialLinks`)
 
-Phosphor duotone brand icons: X, LinkedIn, GitHub, Email (`mailto:`), each in a
-24 px box with an `sr-only` label and `title` attribute; external links open in
-a new tab. Hover/focus shows the tooltip above. Icon colour stays
-`text-secondary` on hover.
+Phosphor duotone brand icons: X, LinkedIn, GitHub, each in a 24 px box with an
+`sr-only` label and `title` attribute; external links open in a new tab.
+Hover/focus shows the tooltip above. Icon colour stays `text-secondary` on
+hover.
 
 ### Copy email (`CopyEmail`)
 
@@ -170,15 +170,6 @@ Bordered card row (`rounded-xl border border-border bg-card px-3 py-2.5`) with
 title, description, and an arrow that appears on hover with a slight diagonal
 shift. Used for the Gear and Activity entries under Development and Personal.
 
-### Now playing (`NowPlaying`)
-
-Server-rendered initial Last.fm state passed into a client component that
-re-polls `GET /api/now-playing` every 30 s (`cache: "no-store"`). Shows the
-Spotify mark (`public/spotify.svg`), “Now playing” / “Last played” / “Last
-played — …”, track · artist link to Last.fm; pulsing icon while a live scrobble
-is playing. Falls back to “Listening is unavailable right now.” or “Nothing
-scrobbled yet.” A skeleton (`NowPlayingSkeleton`) is shown while loading.
-
 ### Activity (`/activity`, `ActivityList`)
 
 Header (title, subtitle, divider) followed by client-side filter buttons
@@ -207,15 +198,15 @@ then a bottom row with copyright and “Last updated”. `Footer` is wrapped in
 ### Icons (`icons.tsx`)
 
 Phosphor Icons (MIT), inline SVG paths. Duotone set for brand marks (X,
-LinkedIn, GitHub, Mail, Book, Film, TV, Spotify); regular set for UI icons
-(arrow, copy, check, chevrons, monitor, terminal, link, sun, moon). Every icon
-accepts `className` and defaults to `size-4` when no size class is supplied.
+LinkedIn, GitHub, Mail, Book, Film, TV); regular set for UI icons (arrow, copy,
+check, chevrons, monitor, terminal, link, sun, moon). Every icon accepts
+`className` and defaults to `size-4` when no size class is supplied.
 
 ## 8. Pages & Routes
 
 | Route | Title | Notes |
 | --- | --- | --- |
-| `/` | (default) | Top bar, hero (avatar, name, “Engineer · AI/ML”, copy email, intro, now playing, social links), Projects grid + “Show all builds” button, Development (Gear link card), Personal (Activity link card), footer. |
+| `/` | (default) | Top bar, hero (avatar, name, “Engineer · AI/ML”, copy email, intro, social links), Projects grid + “Show all builds” button, Development (Gear link card), Personal (Activity link card), footer. |
 | `/builds` | Builds | Project list from `src/lib/projects.ts`. |
 | `/activity` | Activity | Books, films, and series lists with filters if present; see `ActivityList`. |
 | `/gear` | Gear | Setup carousel and hardware/software lists from `src/lib/gear.ts`. |
@@ -232,8 +223,6 @@ Old routes `/work`, `/projects`, `/reads`, `/watches` are not part of the nav.
   rate-limits 5 requests per 10 min per IP (429), returns 503 when SMTP is not
   configured, and sends via Nodemailer (`src/lib/mail.ts`) with the visitor as
   `Reply-To`, answering `{ ok: true }`. Failures answer `{ ok: false, error }`.
-- `GET /api/now-playing` (`src/app/api/now-playing/route.ts`) — returns the
-  Last.fm `NowPlaying` payload as JSON with `cache-control: no-store`.
 
 ## 10. Accessibility
 

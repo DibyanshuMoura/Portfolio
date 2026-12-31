@@ -1,12 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import {
-  GithubIcon,
-  LinkedinIcon,
-  MailIcon,
-  XIcon,
-} from "@/components/icons";
+import { GithubIcon, LinkedinIcon, XIcon } from "@/components/icons";
 import { TooltipBubble } from "@/components/tooltip-bubble";
 import { site } from "@/lib/site";
 
@@ -19,7 +14,6 @@ const SOCIALS = [
     external: true,
   },
   { label: "Github", href: site.links.github, Icon: GithubIcon, external: true },
-  { label: "Email", href: `mailto:${site.links.email}`, Icon: MailIcon, external: false },
 ] as const;
 
 export function SocialLinks() {
