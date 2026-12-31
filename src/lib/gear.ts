@@ -58,6 +58,14 @@ export const gear: readonly GearGroup[] = [
       { label: "graphics", values: [{ text: "Intel UHD Graphics 770" }] },
       { label: "memory", values: [{ text: "16 GB" }] },
       { label: "storage", values: [{ text: "1 TB NVMe · Micron 3400" }] },
+      {
+        label: "keyboard + mouse",
+        values: [{ text: "Dell combo" }],
+      },
+      {
+        label: "headphones",
+        values: [{ text: "Anker Soundcore Space One" }],
+      },
     ],
   },
   {

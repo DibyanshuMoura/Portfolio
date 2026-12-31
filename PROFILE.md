@@ -294,6 +294,8 @@ being added.
 - Integrated graphics: Intel UHD Graphics 770
 - Memory: 16 GB
 - Storage: 1 TB NVMe (Micron 3400)
+- External keyboard + mouse: Dell combo
+- Headphones: Anker Soundcore Space One
 
 ### Software
 
