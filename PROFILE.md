@@ -298,8 +298,6 @@ being added.
 ### Software
 
 - OS: Omarchy Linux, Windows 11
-- Compositor: Hyprland (Wayland)
-- Terminal: foot
 - Shell: bash
 - Editors: Neovim, VS Code
 - Browser: Zen Browser (Linux), Helium Browser (Windows)

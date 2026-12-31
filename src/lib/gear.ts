@@ -74,14 +74,6 @@ export const gear: readonly GearGroup[] = [
         ],
       },
       {
-        label: "compositor",
-        values: [{ text: "Hyprland (Wayland)", href: "https://hyprland.org" }],
-      },
-      {
-        label: "terminal",
-        values: [{ text: "foot", href: "https://codeberg.org/dnkl/foot" }],
-      },
-      {
         label: "shell",
         values: [{ text: "bash", href: "https://www.gnu.org/software/bash/" }],
       },

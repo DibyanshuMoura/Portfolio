@@ -39,6 +39,13 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Remove terminal and compositor rows
+
+- **Software list:** removed the `compositor` (Hyprland) and `terminal` (foot)
+  rows since they come with Omarchy; `PROFILE.md` setup facts updated to match.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  `/gear` check.
+
 ### DONE — 2026-12-31 — Trim Gear software rows
 
 - **Software list:** removed the separate `dual boot`, `language`
