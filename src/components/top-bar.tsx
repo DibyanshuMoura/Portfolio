@@ -13,8 +13,6 @@ const NAV: readonly {
 }[] = [
   { href: "/", label: "Home", page: "home" },
   { href: "/builds", label: "Builds", page: "builds" },
-  { href: "/activity", label: "Activity", page: "activity" },
-  { href: "/gear", label: "Gear", page: "gear" },
   { href: site.resume, label: "Resume", external: true },
 ];
 
@@ -34,7 +32,7 @@ export function TopBar({ active }: { active?: PageKey } = {}) {
       <Container className="flex h-14 items-center justify-between">
         <nav
           aria-label="Main"
-          className="flex items-center gap-2 text-xs font-medium sm:gap-6 sm:text-sm"
+          className="flex items-center gap-5 text-xs font-medium sm:gap-6 sm:text-sm"
         >
           {NAV.map((item) =>
             item.external ? (

@@ -43,6 +43,33 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Simplified nav and wider mobile gap
+
+- **Top bar:** removed Activity and Gear links from the main nav; both remain
+  reachable from the home page cards. Nav is now Home, Builds, Resume.
+- **Mobile spacing:** increased phone nav link gap from `gap-2` to `gap-5`
+  (desktop stays `sm:gap-6`), verified no overflow at 320–390 px.
+- **Verified:** `tsc --noEmit`, `eslint`, `next build`, headless Chromium check.
+
+### DONE — 2026-12-31 — Dark-theme avatar edge + Builds footer gap
+
+- **Avatar:** removed the white silhouette rim. Cleaned the SVG art itself at
+  the 64 px source grid before upscaling: trimmed the skin-coloured blobs
+  sitting on top of the hair (rows 0–1), the vertical skin strip leaking outside
+  the black left-neck outline (x 21, rows 43–48), stray skin pixels leaking onto
+  the shoulder/shirt edges, and replaced brown fringe pixels on the shirt
+  outline with nearby shirt colours. No outline, border, or padding remains;
+  viewBox is back to 256×256 (1024×1024 intrinsic). A copy is saved at
+  `/home/dibyanshu/Downloads/profile-pixel.svg`.
+- **Verified:** headless Chromium dark/light home: top hair silhouette and left
+  neck outline are clean with no skin or brown leaks, and the avatar reads
+  naturally without any added border.
+- **Builds page:** added `pb-12` to the section, matching `/activity` and
+  `/gear`, so stacked project cards no longer sit flush against the footer on
+  small screens.
+- **Verified:** headless Chromium light/dark home + `/builds` mobile; no border
+  or rim added, 51 px padding above footer, no overflow or console errors.
+
 ### DONE — 2026-12-31 — JetBrains Mono Nerd Font + upgraded Downloads avatar
 
 - **Font:** replaced Hanken Grotesk with JetBrains Mono Nerd Font across the

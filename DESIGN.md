@@ -107,11 +107,10 @@ ramx.in.
 ### Top bar (`TopBar`)
 
 Sticky header with skip link (`Skip to content` → `#main`). Left: nav links
-Home, Builds, Activity, Gear, Resume. Active page link gets
-`aria-current="page"`. Right: `ThemeToggle`. Links use `gap-2 text-xs` on
-phones and `gap-6 text-sm` from `sm` (monospace is wider, so this keeps the nav
-and toggle on one line down to 320 px), `text-secondary transition-colors`
-with no hover colour change. Gains
+Home, Builds, Resume. Active page link gets `aria-current="page"`. Right:
+`ThemeToggle`. Links use `gap-5 text-xs` on phones and `gap-6 text-sm` from
+`sm` (monospace is wider, so this keeps the nav and toggle on one line down to
+320 px), `text-secondary transition-colors` with no hover colour change. Gains
 `viewTransitionName: "site-header"` and `data-site-chrome`.
 
 ### Theme toggle (`ThemeToggle`)
@@ -149,8 +148,12 @@ icon to check, and changes `aria-label` to “Copied” for about 2 s.
 96 px pixel-art portrait (`Assets/profile-pixel.svg`, built from the
 `avatar_sharp_64.svg` Downloads reference: transparent background after
 border-connected near-white cleanup, Scale2x-upscaled 4× to a 256×256 pixel
-grid, paths grouped by fill colour, 1024×1024 intrinsic size, `crispEdges`)
-displayed with `object-cover`. Clicking triggers the boop animation.
+grid, paths grouped by fill colour, 1024×1024 intrinsic size, `crispEdges`).
+Leaked skin-coloured pixels on top of the hair, the stray skin strip outside the
+left neck outline, and stray skin/brown pixels on the shirt silhouette are
+removed at the 64 px source grid before upscaling, so there is no outline or
+border around the portrait. Displayed with
+`object-cover`. Clicking triggers the boop animation.
 `aria-label="Boop Dibyanshu's mascot"`.
 
 ### Project card (`ProjectCard`)
