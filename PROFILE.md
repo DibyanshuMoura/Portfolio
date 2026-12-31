@@ -295,7 +295,7 @@ being added.
 - Memory: 16 GB
 - Storage: 1 TB NVMe (Micron 3400)
 - External keyboard + mouse: Dell combo
-- Headphones: Bolt Audio Anchor Over Ear Wireless Headphones with Mic
+- Headphones: Boult Audio Anchor
 
 ### Software
 
