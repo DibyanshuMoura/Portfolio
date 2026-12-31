@@ -83,8 +83,8 @@
 
 @layer base {
   html {
-    /* 17px base: all rem-based type and spacing scale up by about 6%. */
-    font-size: 106.25%;
+    /* 18px base: all rem-based type and spacing scale up by about 12.5%. */
+    font-size: 112.5%;
     scroll-behavior: smooth;
   }
 

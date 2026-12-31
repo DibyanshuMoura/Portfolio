@@ -34,8 +34,8 @@ const jetbrainsMonoNerd = localFont({
 
 export const metadata: Metadata = {
   title: {
-    default: site.displayName,
-    template: `%s — ${site.displayName}`,
+    default: site.name,
+    template: `%s - ${site.name}`,
   },
   description:
     "Dibyanshu Moura is an engineer building full-stack web applications with JavaScript, Node.js, REST APIs, and AI-assisted features.",
