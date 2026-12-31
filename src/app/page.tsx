@@ -51,11 +51,11 @@ export default function Home() {
 
           <Container>
             <section className="space-y-2">
-              <div className="animate-in-up-on-view">
+              <div className="animate-in-up">
                 <h2 className="text-xl font-bold">Projects</h2>
               </div>
               <div
-                className="animate-in-up-on-view grid gap-3 sm:grid-cols-2"
+                className="animate-in-up grid gap-3 sm:grid-cols-2"
                 style={{ animationDelay: "0.05s" }}
               >
                 {projects.map((project) => (
@@ -63,7 +63,7 @@ export default function Home() {
                 ))}
               </div>
               <div
-                className="animate-in-up-on-view flex justify-center pt-2"
+                className="animate-in-up flex justify-center pt-2"
                 style={{ animationDelay: "0.1s" }}
               >
                 <Link href="/builds" className={OUTLINE_BUTTON}>
@@ -75,13 +75,16 @@ export default function Home() {
 
           <Container>
             <section className="space-y-2">
-              <div className="animate-in-up-on-view">
+              <div
+                className="animate-in-up"
+                style={{ animationDelay: "0.15s" }}
+              >
                 <h2 className="text-2xl font-bold">Development</h2>
               </div>
               <div className="flex flex-col gap-2">
                 <div
-                  className="animate-in-up-on-view"
-                  style={{ animationDelay: "0.05s" }}
+                  className="animate-in-up"
+                  style={{ animationDelay: "0.2s" }}
                 >
                   <LinkCard
                     href="/gear"
@@ -95,13 +98,16 @@ export default function Home() {
 
           <Container>
             <section className="space-y-2">
-              <div className="animate-in-up-on-view">
+              <div
+                className="animate-in-up"
+                style={{ animationDelay: "0.25s" }}
+              >
                 <h2 className="text-2xl font-bold">Personal</h2>
               </div>
               <div className="flex flex-col gap-2">
                 <div
-                  className="animate-in-up-on-view"
-                  style={{ animationDelay: "0.05s" }}
+                  className="animate-in-up"
+                  style={{ animationDelay: "0.3s" }}
                 >
                   <LinkCard
                     href="/activity"

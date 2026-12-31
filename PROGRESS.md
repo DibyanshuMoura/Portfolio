@@ -39,6 +39,18 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Home sections load-animate, hero stays static
+
+- **Home motion:** replaced the scroll-driven reveals below the hero with the
+  same staggered `.animate-in-up` load animation used on `/builds`, `/gear`,
+  and `/activity` (Projects heading → grid → button → Development → Gear card
+  → Personal → Activity card, 0–300 ms delays). The hero (avatar, name, role,
+  copy email, intro, social links) remains static.
+- **Cleanup:** removed the now-unused `.animate-in-up-on-view` CSS; updated
+  `DESIGN.md` motion notes.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium home
+  page check.
+
 ### DONE — 2026-12-31 — Add peripherals to Gear hardware
 
 - **Hardware list:** added `keyboard + mouse` (Dell combo) and `headphones`

@@ -90,17 +90,14 @@ ramx.in.
 ## 6. Motion
 
 - `.animate-in-up`: fade + rise (`fade-in-up`, 0.35 s ease-out, both), used with
-  staggered inline `animationDelay`s on page content.
-- `.animate-in-up-on-view`: same rise, driven by CSS scroll-driven animation
-  (`animation-timeline: view(); animation-range: entry 0% entry 55%`). No
-  JavaScript and no DOM class changes, so hydration stays clean; browsers without
-  scroll timelines play the rise once on load instead.
+  staggered inline `animationDelay`s on page content so layers load in
+  sequence. On the home page it applies to the sections below the hero; the
+  hero (avatar, name, role, copy email, intro, social links) stays static.
 - `.tooltip-in`: opacity 0 → 1 with scale 0.95 → 1, 150 ms ease.
 - `.boop-active`: the avatar squash-and-stretch spring keyframes (`boop`,
   0.36 s linear, origin 50% 78%) started on click.
 - `prefers-reduced-motion`: `scroll-behavior: auto`; all animation and
-  transition durations collapse to 0.01 ms; `.animate-in-up-on-view` settles
-  visible.
+  transition durations collapse to 0.01 ms.
 
 ## 7. Components
 
