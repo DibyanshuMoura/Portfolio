@@ -181,7 +181,7 @@ separated by `border-border/40 py-3`. Data in `src/lib/reads.ts` and
 
 ### Gear (`/gear`)
 
-Header with title, subtitle, and a config link with GitHub icon; divider;
+Header with title, subtitle, and an Omarchy GitHub link; divider;
 `SetupCarousel` (prev/next buttons, counter `1 / 3`, click-to-zoom `<dialog>`
 preview); grouped hardware/software lists with icon boxes (`size-9 rounded-md
 border border-border bg-muted`), `h2 text-2xl font-semibold`, rows separated by

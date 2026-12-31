@@ -305,10 +305,8 @@ response before being added.
 - Browser: Zen Browser (Linux), Helium Browser (Windows)
 - Containers: Docker
 - Version control: Git
-- Runtime: Node.js
 - Language: Python 3
-- Config files: `github.com/DibyanshuMoura/config` — a repository of Hyprland and
-  Sway configuration files (the description comes from the repository itself)
+- Omarchy: `https://github.com/omacom/omarchy` — the Omarchy repository
 
 Do not add anything to this list without verifying it on the machine first.
 Python 3 is listed as installed tooling, not as a demonstrated skill.

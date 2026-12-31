@@ -39,6 +39,17 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Point Gear to Omarchy and drop runtime row
+
+- **Gear links:** replaced the old personal config repository everywhere with
+  `https://github.com/omacom/omarchy`; the header link now reads “omarchy” and
+  the software list has an “omarchy” row pointing to the repository.
+- **Software list:** removed the `runtime` (Node.js) entry.
+- **Docs:** updated the Gear metadata description, `DESIGN.md`, and
+  `PROFILE.md` to match.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  `/gear` check.
+
 ### DONE — 2026-12-31 — Refresh Gear setup screenshots and software
 
 - **Screenshots:** replaced `desktop-background.webp`, `desktop-launcher.webp`,

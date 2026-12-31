@@ -20,7 +20,7 @@ export type GearGroup = {
   entries: readonly GearEntry[];
 };
 
-export const configRepo = "https://github.com/DibyanshuMoura/config";
+export const omarchyRepo = "https://github.com/omacom/omarchy";
 
 export type SetupShot = {
   image: StaticImageData;
@@ -112,21 +112,12 @@ export const gear: readonly GearGroup[] = [
         values: [{ text: "Git", href: "https://git-scm.com" }],
       },
       {
-        label: "runtime",
-        values: [{ text: "Node.js", href: "https://nodejs.org" }],
-      },
-      {
         label: "language",
         values: [{ text: "Python 3", href: "https://www.python.org" }],
       },
       {
-        label: "config",
-        values: [
-          {
-            text: "Hyprland / Sway configs",
-            href: configRepo,
-          },
-        ],
+        label: "omarchy",
+        values: [{ text: "Omarchy Linux", href: omarchyRepo }],
       },
     ],
   },

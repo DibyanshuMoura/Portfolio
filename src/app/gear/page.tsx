@@ -9,12 +9,12 @@ import {
 } from "@/components/icons";
 import { SetupCarousel } from "@/components/setup-carousel";
 import { TopBar } from "@/components/top-bar";
-import { configRepo, gear, setupShots } from "@/lib/gear";
+import { gear, omarchyRepo, setupShots } from "@/lib/gear";
 
 export const metadata: Metadata = {
   title: "Gear",
   description:
-    "Screenshots of the running desktop and the hardware and software Dibyanshu Moura builds on — laptop, CPU, GPU, OS, terminal, editor, and config files.",
+    "Screenshots of the running desktop and the hardware and software Dibyanshu Moura builds on — laptop, CPU, GPU, OS, terminal, editor, and Omarchy.",
 };
 
 const GROUP_ICON: Record<string, React.ReactNode> = {
@@ -38,13 +38,13 @@ export default function GearPage() {
                 </p>
               </div>
               <a
-                href={configRepo}
+                href={omarchyRepo}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex shrink-0 items-center gap-2 text-sm text-secondary transition-colors hover:text-foreground"
               >
                 <GithubIcon className="size-4" />
-                config
+                omarchy
               </a>
             </div>
 
