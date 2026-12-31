@@ -23,19 +23,45 @@ This is a personal portfolio, not a resume converted into a website.
     `cache-control: no-store`.
 - Content sources: `PROFILE.md` and `src/lib/*` (`site`, `projects`, `gear`,
   `reads`, `watches`, `lastfm`, `mail`).
-- Assets: `Assets/profile-pixel.svg` (vector pixel-art avatar, transparent
-  background), `Assets/Projects/*.webp`, `Assets/Screenshots/*.webp`,
-  `public/resume.pdf`, `public/spotify.svg`.
+- Assets: `Assets/profile-pixel.svg` (vector pixel-art avatar built from the
+  Downloads `avatar_sharp_64.svg`, transparent background, 256×256 grid),
+  `Assets/Projects/*.webp`, `Assets/Screenshots/*.webp`, `public/resume.pdf`,
+  `public/spotify.svg`, self-hosted subsetted JetBrains Mono Nerd Font woff2
+  files in `src/app/fonts/`.
 - Environment: `.env` (git-ignored) holds `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`,
   `SMTP_PASS`, `MAIL_FROM`, `MAIL_TO`, `LASTFM_API_KEY`, `LASTFM_USER`.
   `.env.example` documents all names.
 - README.md: intentionally absent (removed by the owner in commit `1fe47d5`).
   Setup and design live in `DESIGN.md`, `AGENT.md`, and this file.
-- Checks: `npx tsc --noEmit` pass, `npm run lint` 0 errors (1 existing
-  `<img>` warning in `boop-avatar.tsx`), `npm run build` pass.
-- Git: local working tree has the redesign uncommitted; nothing pushed yet.
+- Checks: `npx tsc --noEmit` pass, `npm run lint` pass (0 errors, 0
+  warnings), `npm run build` pass. Browser check (headless Chromium, light +
+  dark, 1280 px and 320/360/375/390 px): JetBrains Mono Nerd Font loaded,
+  no horizontal overflow, no console errors on `/`, `/builds`, `/activity`,
+  `/gear`.
+- Git: working tree has uncommitted font + avatar changes on top of the
+  committed redesign; nothing pushed.
 
 ## 3. Completed Work
+
+### DONE — 2026-12-31 — JetBrains Mono Nerd Font + upgraded Downloads avatar
+
+- **Font:** replaced Hanken Grotesk with JetBrains Mono Nerd Font across the
+  whole site via `next/font/local` (`--font-jetbrains-mono-nerd`). Subsetted the
+  installed Nerd Font TTFs to Latin/punctuation and converted to woff2
+  (`src/app/fonts/`, ~40 KB each): Regular, Italic, Bold, Bold Italic. Updated
+  `--font-sans` and `--font-mono` in `globals.css` and the root layout.
+- **Avatar:** replaced `Assets/profile-pixel.svg` with an enhanced version of
+  `/home/dibyanshu/Downloads/avatar_sharp_64.svg`: removed the white background
+  (border-connected near-white flood fill; eye whites kept), applied Scale2x
+  twice (64 → 128 → 256 grid) for cleaner diagonals, grouped pixels into paths
+  by fill colour, and set 1024×1024 intrinsic size with `shape-rendering="crispEdges"`.
+  File is ~95 KB (source 111 KB) and renders sharply at the 96 px avatar slot.
+- **Responsive:** monospace widened the top nav and hero name, so nav links
+  use `gap-2 text-xs` on phones (`sm:gap-6 sm:text-sm`) and the hero row uses
+  `gap-3 sm:gap-4`; no horizontal overflow down to 320 px.
+- **Checks:** `npx tsc --noEmit` pass, `npm run lint` pass, `npm run build`
+  pass, headless Chromium verified all four pages plus light/dark and mobile
+  viewports with no console errors.
 
 ### DONE — 2026-12-30 — Fix hydration mismatch in scroll reveal
 
@@ -112,8 +138,8 @@ browser against the live site.
 ## 4. Known Limitations
 
 - No automated test suite is configured.
-- The pixel-art portrait is a stylised pixel-art rendering based on the photo,
-  not a pixel-for-pixel copy of it.
+- The avatar is a 64 px pixel-art source upscaled 4× with Scale2x, not a
+  higher-detail redraw.
 - ramx.in features that depend on its own content (blog search `Ctrl+K`,
   experience expanders, cat variant picker) are not part of this site.
 - `POST /api/contact` requires the `SMTP_*` variables in the deployment
@@ -124,7 +150,6 @@ browser against the live site.
 
 ## 5. Next Tasks
 
-1. Review the full diff (`git status`, `git diff`) and commit the redesign.
+1. Review the full diff (`git status`, `git diff`) and commit the changes.
 2. Push to the remote once the owner confirms.
-3. Optional: replace the pixel-art portrait with a closer redraw if desired.
-4. Optional: configure Vercel environment variables for SMTP and Last.fm.
+3. Optional: configure Vercel environment variables for SMTP and Last.fm.

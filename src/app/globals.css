@@ -3,7 +3,10 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
-  --font-sans: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jetbrains-mono-nerd), ui-monospace,
+    SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mono: var(--font-jetbrains-mono-nerd), ui-monospace, SFMono-Regular,
+    Menlo, Consolas, monospace;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);

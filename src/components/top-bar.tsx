@@ -34,7 +34,7 @@ export function TopBar({ active }: { active?: PageKey } = {}) {
       <Container className="flex h-14 items-center justify-between">
         <nav
           aria-label="Main"
-          className="flex items-center gap-6 text-sm font-medium"
+          className="flex items-center gap-2 text-xs font-medium sm:gap-6 sm:text-sm"
         >
           {NAV.map((item) =>
             item.external ? (

@@ -2,7 +2,7 @@
 
 Authoritative visual and interaction specification for the portfolio site.
 The visual language follows https://ramx.in: a clean light/dark system with a
-narrow centred column, Hanken Grotesk type, Phosphor icons, subtle raised cards,
+narrow centred column, JetBrains Mono Nerd Font type, Phosphor icons, subtle raised cards,
 and a few small interactive touches (tooltips, theme toggle with D shortcut,
 boopable avatar, copy-email swap). Where this file and the source disagree,
 inspect the source and update this file.
@@ -49,8 +49,11 @@ ramx.in.
 
 ## 3. Typography
 
-- Family: **Hanken Grotesk** via `next/font/google` (`--font-hanken-grotesk`,
-  fallbacks ui-sans-serif, system-ui, sans-serif), applied on `body`.
+- Family: **JetBrains Mono Nerd Font** (self-hosted via `next/font/local` from
+  `src/app/fonts/JetBrainsMonoNerdFont-{Regular,Italic,Bold,BoldItalic}.woff2`,
+  Latin-subsetted; CSS variable `--font-jetbrains-mono-nerd`, fallbacks
+  `ui-monospace`, `SFMono-Regular`, Menlo, Consolas, monospace), applied on
+  `body`. Weights 400 and 700 (plus italics) are available.
 - Body copy: `text-sm`; muted descriptions use `text-secondary` or
   `text-muted-foreground`.
 - Home hero name: `text-lg` on phones, `sm:text-2xl`, bold.
@@ -68,7 +71,8 @@ ramx.in.
   `supports-backdrop-filter:bg-background/60`.
 - Page top padding: `pt-8` on every page.
 - Home: `space-y-10 pt-8 pb-16` (the extra bottom padding leaves a 64 px gap
-  before the footer). Hero items use `gap-4`.
+  before the footer). Hero items use `gap-4` (`gap-3` for the avatar/name row
+  on phones so the monospace name fits at 320 px).
 - Subpages: header block `pb-8`, thin `bg-border` divider, then content; bottom
   padding `pb-12`.
 - Footer: `border-t border-border bg-muted/30`, `py-12`, with a bottom-docked
@@ -104,8 +108,10 @@ ramx.in.
 
 Sticky header with skip link (`Skip to content` → `#main`). Left: nav links
 Home, Builds, Activity, Gear, Resume. Active page link gets
-`aria-current="page"`. Right: `ThemeToggle`. Links use `text-secondary
-transition-colors` with no hover colour change. Gains
+`aria-current="page"`. Right: `ThemeToggle`. Links use `gap-2 text-xs` on
+phones and `gap-6 text-sm` from `sm` (monospace is wider, so this keeps the nav
+and toggle on one line down to 320 px), `text-secondary transition-colors`
+with no hover colour change. Gains
 `viewTransitionName: "site-header"` and `data-site-chrome`.
 
 ### Theme toggle (`ThemeToggle`)
@@ -140,10 +146,12 @@ icon to check, and changes `aria-label` to “Copied” for about 2 s.
 
 ### Avatar (`BoopAvatar`)
 
-96 px pixel-art portrait (`Assets/profile-pixel.svg`, a vector pixel-art SVG
-with a transparent background, 192×192 pixel grid, lighter skin tones, crisp
-edges) displayed with `object-cover` and `rounded-full`. Clicking triggers the
-boop animation. `aria-label="Boop Dibyanshu's mascot"`.
+96 px pixel-art portrait (`Assets/profile-pixel.svg`, built from the
+`avatar_sharp_64.svg` Downloads reference: transparent background after
+border-connected near-white cleanup, Scale2x-upscaled 4× to a 256×256 pixel
+grid, paths grouped by fill colour, 1024×1024 intrinsic size, `crispEdges`)
+displayed with `object-cover`. Clicking triggers the boop animation.
+`aria-label="Boop Dibyanshu's mascot"`.
 
 ### Project card (`ProjectCard`)
 
