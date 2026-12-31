@@ -282,9 +282,9 @@ The goal is to present a credible, technically curious developer whose work demo
 ## 12. Stack and Setup (updated 2026-12-31)
 
 Facts about the machine and the tools I actually use. Hardware was verified
-from the machine on 2026-10-18; the owner confirmed the dual-boot OS and
-browser update on 2026-12-31. Every external link was checked for a successful
-response before being added.
+from the machine on 2026-10-18; the owner confirmed the OS and browser update
+on 2026-12-31. Every external link was checked for a successful response before
+being added.
 
 ### Hardware
 
@@ -297,7 +297,7 @@ response before being added.
 
 ### Software
 
-- OS: Omarchy Linux and Windows 11 (dual boot)
+- OS: Omarchy Linux, Windows 11
 - Compositor: Hyprland (Wayland)
 - Terminal: foot
 - Shell: bash

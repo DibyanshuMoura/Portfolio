@@ -39,6 +39,15 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Trim Gear software rows
+
+- **Software list:** removed the separate `dual boot`, `language`
+  (Python 3), and `omarchy` rows. OS is shown once as Omarchy Linux and
+  Windows 11; the header still links to the Omarchy repository.
+- **Docs:** removed the dual-boot wording from `PROFILE.md` setup facts.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  `/gear` check.
+
 ### DONE — 2026-12-31 — Point Gear to Omarchy and drop runtime row
 
 - **Gear links:** replaced the old personal config repository everywhere with

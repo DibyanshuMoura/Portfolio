@@ -74,10 +74,6 @@ export const gear: readonly GearGroup[] = [
         ],
       },
       {
-        label: "dual boot",
-        values: [{ text: "Omarchy Linux + Windows 11" }],
-      },
-      {
         label: "compositor",
         values: [{ text: "Hyprland (Wayland)", href: "https://hyprland.org" }],
       },
@@ -110,14 +106,6 @@ export const gear: readonly GearGroup[] = [
       {
         label: "version control",
         values: [{ text: "Git", href: "https://git-scm.com" }],
-      },
-      {
-        label: "language",
-        values: [{ text: "Python 3", href: "https://www.python.org" }],
-      },
-      {
-        label: "omarchy",
-        values: [{ text: "Omarchy Linux", href: omarchyRepo }],
       },
     ],
   },
