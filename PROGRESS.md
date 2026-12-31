@@ -39,6 +39,14 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2026-12-31 — Update home intro
+
+- **Home intro:** updated `site.intro` to “I like turning ideas into working
+  software. Mostly building full-stack applications, experimenting with APIs,
+  and exploring the world of AI and machine learning.”
+- **Verified:** `tsc --noEmit`, `eslint`, `next build`, headless Chromium home
+  page check.
+
 ### DONE — 2026-12-31 — Remove listening row and social email icon
 
 - **Listening removed:** Last.fm API access now requires a paid Pro

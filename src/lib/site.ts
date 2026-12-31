@@ -2,7 +2,7 @@ export const site = {
   name: "Dibyanshu Moura",
   displayName: "Dibyanshu",
   intro:
-    "I build practical software applications while working toward AI and machine learning — mostly full-stack, with APIs, databases, and AI-assisted features.",
+    "I like turning ideas into working software. Mostly building full-stack applications, experimenting with APIs, and exploring the world of AI and machine learning.",
   resume: "/resume.pdf",
   links: {
     email: "work.dibyanshumoura@gmail.com",
