@@ -64,7 +64,11 @@ export const gear: readonly GearGroup[] = [
       },
       {
         label: "headphones",
-        values: [{ text: "Anker Soundcore Space One" }],
+        values: [
+          {
+            text: "Bolt Audio Anchor Over Ear Wireless Headphones with Mic",
+          },
+        ],
       },
     ],
   },

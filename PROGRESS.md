@@ -42,7 +42,8 @@ This is a personal portfolio, not a resume converted into a website.
 ### DONE — 2026-12-31 — Add peripherals to Gear hardware
 
 - **Hardware list:** added `keyboard + mouse` (Dell combo) and `headphones`
-  (Anker Soundcore Space One); `PROFILE.md` hardware facts updated to match.
+  (Bolt Audio Anchor Over Ear Wireless Headphones with Mic); `PROFILE.md`
+  hardware facts updated to match.
 - **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
   `/gear` check.
 
