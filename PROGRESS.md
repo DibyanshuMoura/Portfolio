@@ -42,8 +42,8 @@ This is a personal portfolio, not a resume converted into a website.
 ### DONE — 2027-01-01 — Adjust profile row alignment and avatar gap
 
 - **Home profile row:** indented the avatar/name row with `pl-3 sm:pl-8` and
-  increased the avatar-to-name gap from `gap-3 sm:gap-4` to
-  `gap-4 sm:gap-8`.
+  increased the avatar-to-name gap from `gap-3 sm:gap-4` to `gap-4 sm:gap-8`,
+  then trimmed 2 px to `gap-[16px] sm:gap-[34px]`; avatar raised to `size-18`.
 - **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
   desktop/mobile overflow check.
 

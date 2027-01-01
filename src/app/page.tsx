@@ -23,7 +23,7 @@ export default function Home() {
         <div className="space-y-10 pt-8 pb-16">
           <Container>
             <div className="flex flex-col gap-6">
-              <div className="flex items-center gap-4 pl-3 sm:gap-8 sm:pl-8">
+              <div className="flex items-center gap-[16px] pl-3 sm:gap-[34px] sm:pl-8">
                 <BoopAvatar
                   src={profilePhoto.src}
                   width={profilePhoto.width}

@@ -74,7 +74,8 @@ ramx.in.
 - Page top padding: `pt-8` on every page.
 - Home: `space-y-10 pt-8 pb-16` (the extra bottom padding leaves a 64 px gap
   before the footer). Hero items use `gap-6`; the avatar/name row is indented
-  `pl-3 sm:pl-8` with `gap-4 sm:gap-8` between the avatar and name block.
+  `pl-3 sm:pl-8` with `gap-[16px] sm:gap-[34px]` between the avatar and name
+  block.
 - Subpages: header block `pb-8`, thin `bg-border` divider, then content; bottom
   padding `pb-12`.
 - Footer: `border-t border-border bg-muted/30`, `py-12`, with a bottom-docked
@@ -144,7 +145,7 @@ icon to check, and changes `aria-label` to “Copied” for about 2 s.
 
 ### Avatar (`BoopAvatar`)
 
-72 px (`size-16`) pixel-art portrait (`Assets/profile-pixel.svg`, built from the
+81 px (`size-18`) pixel-art portrait (`Assets/profile-pixel.svg`, built from the
 `avatar_sharp_64.svg` Downloads reference: transparent background after
 border-connected near-white cleanup, Scale2x-upscaled 4× to a 256×256 pixel
 grid, paths grouped by fill colour, 1024×1024 intrinsic size, `crispEdges`).
