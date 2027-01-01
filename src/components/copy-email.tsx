@@ -38,14 +38,14 @@ export function CopyEmail() {
         {site.links.email}
       </span>
       <span className="block group-hover:text-primary md:hidden">Email</span>
-      <span className="relative inline-flex size-4 shrink-0 items-center justify-center group-hover:text-primary">
+      <span className="relative inline-flex size-5 shrink-0 items-center justify-center group-hover:text-primary">
         <CopyIcon
-          className={`absolute inset-0 size-4 text-current transition-[opacity,transform] duration-200 ease-out ${
+          className={`absolute inset-0 size-5 text-current transition-[opacity,transform] duration-200 ease-out ${
             copied ? "opacity-0 scale-50" : "opacity-100 scale-100"
           }`}
         />
         <CheckIcon
-          className={`absolute inset-0 size-4 transition-[opacity,transform] duration-200 ease-out ${
+          className={`absolute inset-0 size-5 transition-[opacity,transform] duration-200 ease-out ${
             copied ? "opacity-100 scale-100" : "opacity-0 scale-50"
           }`}
         />

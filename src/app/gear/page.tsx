@@ -18,8 +18,8 @@ export const metadata: Metadata = {
 };
 
 const GROUP_ICON: Record<string, React.ReactNode> = {
-  hardware: <MonitorIcon className="size-4" />,
-  software: <TerminalIcon className="size-4" />,
+  hardware: <MonitorIcon className="size-5" />,
+  software: <TerminalIcon className="size-5" />,
 };
 
 export default function GearPage() {
@@ -43,7 +43,7 @@ export default function GearPage() {
                 rel="noopener noreferrer"
                 className="flex shrink-0 items-center gap-2 text-sm text-secondary transition-colors hover:text-foreground"
               >
-                <GithubIcon className="size-4" />
+                <GithubIcon className="size-5" />
                 omarchy
               </a>
             </div>
@@ -72,7 +72,7 @@ export default function GearPage() {
                   <div className="flex items-center gap-2">
                     <span className="flex size-9 shrink-0 items-center justify-center rounded-md border border-border bg-muted text-muted-foreground">
                       {GROUP_ICON[group.title] ?? (
-                        <TerminalIcon className="size-4" />
+                        <TerminalIcon className="size-5" />
                       )}
                     </span>
                     <h2 className="text-2xl font-semibold">{group.title}</h2>
@@ -102,7 +102,7 @@ export default function GearPage() {
                                     {value.text}
                                   </span>
                                   <span className="shrink-0">
-                                    <LinkIcon className="size-4 text-secondary" />
+                                    <LinkIcon className="size-5 text-secondary" />
                                   </span>
                                 </a>
                               ) : (

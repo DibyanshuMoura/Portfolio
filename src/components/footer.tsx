@@ -97,7 +97,7 @@ export function Footer() {
                   rel={link.external ? "noopener noreferrer" : undefined}
                   className="flex size-9 items-center justify-center rounded-lg border border-border bg-background text-muted-foreground transition-colors hover:bg-muted hover:text-primary"
                 >
-                  <link.Icon className="size-5" />
+                  <link.Icon className="size-6" />
                 </a>
               ))}
             </div>

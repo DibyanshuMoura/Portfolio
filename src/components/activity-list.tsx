@@ -112,7 +112,7 @@ export function ActivityList({
         {showBooks ? (
           <Group
             title="Books"
-            icon={<BookIcon className="size-4 text-muted-foreground" />}
+            icon={<BookIcon className="size-5 text-muted-foreground" />}
             rows={books.map((book) => ({
               key: book.title,
               name: book.title,
@@ -124,7 +124,7 @@ export function ActivityList({
         {showMovies ? (
           <Group
             title="Movies"
-            icon={<FilmIcon className="size-4 text-muted-foreground" />}
+            icon={<FilmIcon className="size-5 text-muted-foreground" />}
             rows={watchRows(films)}
             delay={80}
           />
@@ -132,7 +132,7 @@ export function ActivityList({
         {showSeries ? (
           <Group
             title="Series"
-            icon={<TvIcon className="size-4 text-muted-foreground" />}
+            icon={<TvIcon className="size-5 text-muted-foreground" />}
             rows={watchRows(series)}
             delay={160}
           />

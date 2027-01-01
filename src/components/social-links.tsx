@@ -37,8 +37,8 @@ export function SocialLinks() {
           onBlur={() => setOpen((current) => (current === label ? null : current))}
           className="relative flex items-center gap-2 text-secondary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
-          <span className="size-6" aria-hidden="true">
-            <Icon className="size-5" />
+          <span className="size-7" aria-hidden="true">
+            <Icon className="size-6" />
           </span>
           <span className="sr-only">{label}</span>
           {open === label ? <TooltipBubble label={label} side="top" /> : null}

@@ -39,7 +39,7 @@ export function ProjectCard({ project }: { project: Project }) {
           {project.tagline}
         </p>
         <div className="mt-auto flex items-center justify-end gap-3 pt-1.5">
-          <ArrowRightIcon className="size-4 shrink-0 text-muted-foreground opacity-0 transition-[opacity,translate] duration-150 ease-out group-hover/card:translate-x-0.5 group-hover/card:opacity-100" />
+          <ArrowRightIcon className="size-5 shrink-0 text-muted-foreground opacity-0 transition-[opacity,translate] duration-150 ease-out group-hover/card:translate-x-0.5 group-hover/card:opacity-100" />
         </div>
       </div>
     </a>

@@ -24,7 +24,7 @@ export function LinkCard({
         </p>
       </div>
       <span className="inline-flex shrink-0 opacity-0 transition-opacity group-hover:opacity-100">
-        <ArrowRightIcon className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+        <ArrowRightIcon className="size-5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
       </span>
     </Link>
   );

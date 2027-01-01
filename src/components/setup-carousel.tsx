@@ -34,7 +34,7 @@ export function SetupCarousel({ shots }: { shots: readonly SetupShot[] }) {
 
       <div className="flex items-center justify-between gap-2">
         <button type="button" onClick={() => step(-1)} className={STEP_BUTTON}>
-          <ChevronLeftIcon className="size-4" />
+          <ChevronLeftIcon className="size-5" />
           <span>prev</span>
         </button>
         <span
@@ -45,7 +45,7 @@ export function SetupCarousel({ shots }: { shots: readonly SetupShot[] }) {
         </span>
         <button type="button" onClick={() => step(1)} className={STEP_BUTTON}>
           <span>next</span>
-          <ChevronRightIcon className="size-4" />
+          <ChevronRightIcon className="size-5" />
         </button>
       </div>
 

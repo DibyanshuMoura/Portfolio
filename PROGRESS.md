@@ -39,6 +39,17 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Enlarge UI glyphs and shrink profile avatar
+
+- **Glyphs:** increased inline icon sizes from `size-4` to `size-5` across
+  cards, activity rows, gear rows, theme toggle, copy-email, and carousel
+  controls; social/footer brand marks moved from `size-5` to `size-6`
+  (social box from `size-6` to `size-7`); all icon defaults now `size-5`.
+- **Profile avatar:** decreased `BoopAvatar` from `size-24` to `size-20`,
+  then further to `size-16` (72 px).
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile checks.
+
 ### DONE — 2027-01-01 — Slightly widen the content column
 
 - **Layout:** increased the shared `Container` from `max-w-2xl` (42 rem) to

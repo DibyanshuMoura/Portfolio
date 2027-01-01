@@ -7,7 +7,7 @@ type IconProps = {
  * Regular weight for UI icons, duotone for brand marks.
  */
 
-export function ArrowRightIcon({ className = "size-4" }: IconProps) {
+export function ArrowRightIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -21,7 +21,7 @@ export function ArrowRightIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function CopyIcon({ className = "size-4" }: IconProps) {
+export function CopyIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -35,7 +35,7 @@ export function CopyIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function CheckIcon({ className = "size-4" }: IconProps) {
+export function CheckIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -49,7 +49,7 @@ export function CheckIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function ChevronLeftIcon({ className = "size-4" }: IconProps) {
+export function ChevronLeftIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -63,7 +63,7 @@ export function ChevronLeftIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function ChevronRightIcon({ className = "size-4" }: IconProps) {
+export function ChevronRightIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -77,7 +77,7 @@ export function ChevronRightIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function MonitorIcon({ className = "size-4" }: IconProps) {
+export function MonitorIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -91,7 +91,7 @@ export function MonitorIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function TerminalIcon({ className = "size-4" }: IconProps) {
+export function TerminalIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -105,7 +105,7 @@ export function TerminalIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function BookIcon({ className = "size-4" }: IconProps) {
+export function BookIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -120,7 +120,7 @@ export function BookIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function FilmIcon({ className = "size-4" }: IconProps) {
+export function FilmIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -135,7 +135,7 @@ export function FilmIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function TvIcon({ className = "size-4" }: IconProps) {
+export function TvIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -150,7 +150,7 @@ export function TvIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function LinkIcon({ className = "size-4" }: IconProps) {
+export function LinkIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -164,7 +164,7 @@ export function LinkIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function XIcon({ className = "size-4" }: IconProps) {
+export function XIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -179,7 +179,7 @@ export function XIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function LinkedinIcon({ className = "size-4" }: IconProps) {
+export function LinkedinIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -194,7 +194,7 @@ export function LinkedinIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function GithubIcon({ className = "size-4" }: IconProps) {
+export function GithubIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -209,7 +209,7 @@ export function GithubIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function MailIcon({ className = "size-4" }: IconProps) {
+export function MailIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -224,7 +224,7 @@ export function MailIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function SunIcon({ className = "size-4" }: IconProps) {
+export function SunIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -238,7 +238,7 @@ export function SunIcon({ className = "size-4" }: IconProps) {
   );
 }
 
-export function MoonIcon({ className = "size-4" }: IconProps) {
+export function MoonIcon({ className = "size-5" }: IconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

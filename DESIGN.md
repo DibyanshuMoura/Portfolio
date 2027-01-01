@@ -131,10 +131,10 @@ social links (side top) and the theme toggle (side bottom).
 
 ### Social links (`SocialLinks`)
 
-Phosphor duotone brand icons: X, LinkedIn, GitHub, each in a 24 px box with an
-`sr-only` label and `title` attribute; external links open in a new tab.
-Hover/focus shows the tooltip above. Icon colour stays `text-secondary` on
-hover.
+Phosphor duotone brand icons: X, LinkedIn, GitHub, each in a `size-7` box with
+a `size-6` glyph, an `sr-only` label and `title` attribute; external links open
+in a new tab. Hover/focus shows the tooltip above. Icon colour stays
+`text-secondary` on hover.
 
 ### Copy email (`CopyEmail`)
 
@@ -144,7 +144,7 @@ icon to check, and changes `aria-label` to “Copied” for about 2 s.
 
 ### Avatar (`BoopAvatar`)
 
-96 px pixel-art portrait (`Assets/profile-pixel.svg`, built from the
+72 px (`size-16`) pixel-art portrait (`Assets/profile-pixel.svg`, built from the
 `avatar_sharp_64.svg` Downloads reference: transparent background after
 border-connected near-white cleanup, Scale2x-upscaled 4× to a 256×256 pixel
 grid, paths grouped by fill colour, 1024×1024 intrinsic size, `crispEdges`).
@@ -199,7 +199,7 @@ then a bottom row with copyright and “Last updated”. `Footer` is wrapped in
 Phosphor Icons (MIT), inline SVG paths. Duotone set for brand marks (X,
 LinkedIn, GitHub, Mail, Book, Film, TV); regular set for UI icons (arrow, copy,
 check, chevrons, monitor, terminal, link, sun, moon). Every icon accepts
-`className` and defaults to `size-4` when no size class is supplied.
+`className` and defaults to `size-5` when no size class is supplied.
 
 ## 8. Pages & Routes
 
