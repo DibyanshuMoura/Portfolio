@@ -39,6 +39,12 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Update home intro copy
+
+- **Home intro:** changed `site.intro` to “Love building things, exploring
+  ideas & figuring out how stuff works.”
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, live home page check.
+
 ### DONE — 2027-01-01 — Narrow the content column
 
 - **Layout:** reduced the shared `Container` from `max-w-4xl` to `max-w-3xl`,
