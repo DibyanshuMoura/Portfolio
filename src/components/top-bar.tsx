@@ -29,10 +29,10 @@ export function TopBar({ active }: { active?: PageKey } = {}) {
       >
         Skip to content
       </a>
-      <Container className="flex h-14 items-center justify-between">
+      <Container className="flex h-16 items-center justify-between">
         <nav
           aria-label="Main"
-          className="flex items-center gap-5 text-xs font-medium sm:gap-6 sm:text-sm"
+          className="flex items-center gap-5 text-sm font-medium sm:gap-6 sm:text-base"
         >
           {NAV.map((item) =>
             item.external ? (

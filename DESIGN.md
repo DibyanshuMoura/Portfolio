@@ -68,7 +68,7 @@ ramx.in.
   The root font size stays 18 px (`html { font-size: 112.5% }`), so all
   rem-based type and spacing remain about 12.5% larger than the ramx.in base
   (16 px) while the content column is narrower.
-- Top bar height: `h-14`, sticky, `bg-background/95 backdrop-blur` with
+- Top bar height: `h-16`, sticky, `bg-background/95 backdrop-blur` with
   `supports-backdrop-filter:bg-background/60`.
 - Page top padding: `pt-8` on every page.
 - Home: `space-y-10 pt-8 pb-16` (the extra bottom padding leaves a 64 px gap
@@ -106,7 +106,7 @@ ramx.in.
 
 Sticky header with skip link (`Skip to content` → `#main`). Left: nav links
 Home, Projects, Resume. Active page link gets `aria-current="page"`. Right:
-`ThemeToggle`. Links use `gap-5 text-xs` on phones and `gap-6 text-sm` from
+`ThemeToggle`. Links use `gap-5 text-sm` on phones and `gap-6 text-base` from
 `sm` (monospace is wider, so this keeps the nav and toggle on one line down to
 320 px), `text-secondary transition-colors` with no hover colour change. Gains
 `viewTransitionName: "site-header"` and `data-site-chrome`.

@@ -39,6 +39,13 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Enlarge navbar text and height
+
+- **Top bar:** height changed from `h-14` to `h-16`; nav links increased from
+  `text-xs sm:text-sm` to `text-sm sm:text-base`.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile checks with no overflow or console errors.
+
 ### DONE — 2027-01-01 — Update home intro copy
 
 - **Home intro:** changed `site.intro` to “Love building things, exploring
