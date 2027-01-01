@@ -39,6 +39,13 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Adjust profile row alignment and avatar gap
+
+- **Home profile row:** indented the avatar/name row with `pl-3` and increased
+  the avatar-to-name gap from `gap-3 sm:gap-4` to `gap-4 sm:gap-6`.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile overflow check.
+
 ### DONE — 2027-01-01 — Increase home hero vertical spacing
 
 - **Home hero:** changed the vertical gap between the name row, intro
