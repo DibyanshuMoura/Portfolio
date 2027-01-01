@@ -39,6 +39,13 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Narrow the content column
+
+- **Layout:** reduced the shared `Container` from `max-w-4xl` to `max-w-3xl`
+  while keeping the 18 px root font size unchanged.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile checks with no overflow or console errors.
+
 ### DONE — 2026-12-31 — Rename Builds to Projects
 
 - **Rename:** route `/builds` is now `/projects` (`src/app/projects/page.tsx`).
