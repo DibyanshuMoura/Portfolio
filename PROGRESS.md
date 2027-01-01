@@ -41,8 +41,9 @@ This is a personal portfolio, not a resume converted into a website.
 
 ### DONE — 2027-01-01 — Narrow the content column
 
-- **Layout:** reduced the shared `Container` from `max-w-4xl` to `max-w-3xl`
-  while keeping the 18 px root font size unchanged.
+- **Layout:** reduced the shared `Container` from `max-w-4xl` to `max-w-3xl`,
+  then further to `max-w-2xl`, while keeping the 18 px root font size
+  unchanged.
 - **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
   desktop/mobile checks with no overflow or console errors.
 
