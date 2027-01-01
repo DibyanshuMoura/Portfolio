@@ -44,7 +44,7 @@ This is a personal portfolio, not a resume converted into a website.
 - **Home profile row:** indented the avatar/name row with `pl-3 sm:pl-8` and
   increased the avatar-to-name gap from `gap-3 sm:gap-4` to `gap-4 sm:gap-8`,
   then trimmed 2 px to `gap-[16px] sm:gap-[34px]`; the left indent was trimmed
-  further to `pl-[4px] sm:pl-[24px]`; avatar raised to `size-18`.
+  further to `pl-0 sm:pl-[12px]`; avatar raised to `size-18`.
 - **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
   desktop/mobile overflow check.
 

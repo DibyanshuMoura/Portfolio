@@ -74,7 +74,7 @@ ramx.in.
 - Page top padding: `pt-8` on every page.
 - Home: `space-y-10 pt-8 pb-16` (the extra bottom padding leaves a 64 px gap
   before the footer). Hero items use `gap-6`; the avatar/name row uses
-  `pl-[4px] sm:pl-[24px]` with `gap-[16px] sm:gap-[34px]` between the avatar
+  `pl-0 sm:pl-[12px]` with `gap-[16px] sm:gap-[34px]` between the avatar
   and name block.
 - Subpages: header block `pb-8`, thin `bg-border` divider, then content; bottom
   padding `pb-12`.
