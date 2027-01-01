@@ -119,16 +119,19 @@ Home, Projects, Resume. Active page link gets `aria-current="page"`. Right:
 Click toggles `dark`/`light` on `<html>` (removing both, adding the chosen one),
 writes `localStorage.theme`, `color-scheme`, and the `theme-color` meta.
 Keyboard shortcut `D` toggles it from anywhere (ignored while typing in inputs).
-Hover/focus shows the tooltip “Toggle mode (D)” below the button (16 px gap).
-State is read with `useSyncExternalStore` on the `html` class attribute, so the
-`aria-label` (“Switch to dark mode” / “Switch to light mode”) stays in sync.
+Hover/focus shows the tooltip “Toggle mode (D)” below the button (16 px gap),
+right-aligned to the button so it stays inside the viewport; tooltips are
+hidden on touch/no-hover devices. State is read with `useSyncExternalStore` on
+the `html` class attribute, so the `aria-label` (“Switch to dark mode” /
+“Switch to light mode”) stays in sync.
 
 ### Tooltips (`TooltipBubble`)
 
 Replica of the Radix tooltip look: rounded-md, `bg-foreground`, `px-3 py-1.5`,
 `text-xs`, `text-background`, 16 px offset (`mb-4` / `mt-4`), rotated-square
 arrow, `sr-only` `role="tooltip"` text, and `.tooltip-in` entrance. Used on
-social links (side top) and the theme toggle (side bottom).
+social links (side top, centered) and the theme toggle (side bottom, right
+aligned). Hidden on `(hover: none)`/`(pointer: coarse)` devices.
 
 ### Social links (`SocialLinks`)
 

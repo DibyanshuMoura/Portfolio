@@ -87,7 +87,9 @@ export function ThemeToggle() {
     >
       <SunIcon className="absolute size-4 opacity-0 scale-50 transition-[opacity,transform] duration-200 ease-out dark:opacity-100 dark:scale-100" />
       <MoonIcon className="absolute size-4 opacity-100 scale-100 transition-[opacity,transform] duration-200 ease-out dark:opacity-0 dark:scale-50" />
-      {hovered ? <TooltipBubble label="Toggle mode (D)" side="bottom" /> : null}
+      {hovered ? (
+        <TooltipBubble label="Toggle mode (D)" side="bottom" align="end" />
+      ) : null}
     </button>
   );
 }

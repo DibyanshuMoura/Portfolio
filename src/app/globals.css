@@ -174,6 +174,12 @@
   }
 }
 
+@media (hover: none), (pointer: coarse) {
+  .tooltip-layer {
+    display: none;
+  }
+}
+
 @keyframes tooltip-in {
   from {
     opacity: 0;

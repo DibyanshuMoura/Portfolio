@@ -1,14 +1,21 @@
 export function TooltipBubble({
   label,
   side = "top",
+  align = "center",
 }: {
   label: string;
   side?: "top" | "bottom";
+  align?: "center" | "end";
 }) {
+  const position =
+    align === "end" ? "right-0" : "left-1/2 -translate-x-1/2";
+  const arrowPosition =
+    align === "end" ? "right-3" : "left-1/2 -translate-x-1/2";
+
   return (
     <span
       data-state="delayed-open"
-      className={`pointer-events-none absolute left-1/2 z-50 -translate-x-1/2 ${
+      className={`tooltip-layer pointer-events-none absolute z-50 ${position} ${
         side === "top" ? "bottom-full mb-4" : "top-full mt-4"
       }`}
     >
@@ -17,7 +24,7 @@ export function TooltipBubble({
       </span>
       <span
         aria-hidden="true"
-        className={`absolute left-1/2 size-2.5 -translate-x-1/2 rotate-45 rounded-[2px] bg-foreground ${
+        className={`absolute ${arrowPosition} size-2.5 rotate-45 rounded-[2px] bg-foreground ${
           side === "top" ? "top-full -translate-y-1/2" : "bottom-full translate-y-1/2"
         }`}
       />

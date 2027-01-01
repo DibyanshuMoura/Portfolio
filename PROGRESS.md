@@ -39,6 +39,16 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Fix mobile theme tooltip overflow
+
+- **Theme toggle tooltip:** right-aligned the tooltip to the button (`align="end"`)
+  so it no longer extends past the right viewport edge on narrow screens.
+- **Touch devices:** hid `.tooltip-layer` tooltips on `(hover: none)` and
+  `(pointer: coarse)` devices so tapping the theme toggle does not leave a
+  hover-style tooltip on screen.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  mobile tap check with no horizontal overflow.
+
 ### DONE — 2027-01-01 — Adjust profile row alignment and avatar gap
 
 - **Home profile row:** indented the avatar/name row with `pl-3 sm:pl-8` and
