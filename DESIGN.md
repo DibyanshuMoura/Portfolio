@@ -73,7 +73,7 @@ ramx.in.
   `supports-backdrop-filter:bg-background/60`.
 - Page top padding: `pt-8` on every page.
 - Home: `space-y-10 pt-8 pb-16` (the extra bottom padding leaves a 64 px gap
-  before the footer). Hero items use `gap-4` (`gap-3` for the avatar/name row
+  before the footer). Hero items use `gap-6` (`gap-3` for the avatar/name row
   on phones so the monospace name fits at 320 px).
 - Subpages: header block `pb-8`, thin `bg-border` divider, then content; bottom
   padding `pb-12`.

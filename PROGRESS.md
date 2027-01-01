@@ -39,6 +39,13 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Increase home hero vertical spacing
+
+- **Home hero:** changed the vertical gap between the name row, intro
+  paragraph, and social glyphs from `gap-4` to `gap-6`.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile checks.
+
 ### DONE — 2027-01-01 — Enlarge UI glyphs and shrink profile avatar
 
 - **Glyphs:** increased inline icon sizes from `size-4` to `size-5` across
