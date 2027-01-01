@@ -144,7 +144,7 @@ icon to check, and changes `aria-label` to “Copied” for about 2 s.
 
 ### Avatar (`BoopAvatar`)
 
-63 px (`size-14`) pixel-art portrait (`Assets/profile-pixel.svg`, built from the
+72 px (`size-16`) pixel-art portrait (`Assets/profile-pixel.svg`, built from the
 `avatar_sharp_64.svg` Downloads reference: transparent background after
 border-connected near-white cleanup, Scale2x-upscaled 4× to a 256×256 pixel
 grid, paths grouped by fill colour, 1024×1024 intrinsic size, `crispEdges`).

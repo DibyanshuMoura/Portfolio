@@ -61,7 +61,7 @@ This is a personal portfolio, not a resume converted into a website.
   controls; social/footer brand marks moved from `size-5` to `size-6`
   (social box from `size-6` to `size-7`); all icon defaults now `size-5`.
 - **Profile avatar:** decreased `BoopAvatar` from `size-24` to `size-20`,
-  then `size-16` (72 px), then `size-14` (63 px).
+  then `size-16` (72 px), `size-14` (63 px), then raised back to `size-16`.
 - **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
   desktop/mobile checks.
 

@@ -27,7 +27,7 @@ export function BoopAvatar({
       type="button"
       onClick={boop}
       aria-label="Boop Dibyanshu's mascot"
-      className="relative block size-14 shrink-0 cursor-pointer appearance-none border-0 bg-transparent p-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+      className="relative block size-16 shrink-0 cursor-pointer appearance-none border-0 bg-transparent p-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
     >
       <span
         ref={artRef}
