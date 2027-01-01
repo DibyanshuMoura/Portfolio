@@ -39,6 +39,21 @@ This is a personal portfolio, not a resume converted into a website.
 
 ## 3. Completed Work
 
+### DONE — 2027-01-01 — Slightly widen the content column
+
+- **Layout:** increased the shared `Container` from `max-w-2xl` (42 rem) to
+  `max-w-[45rem]` while keeping the 18 px root font size unchanged.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile checks.
+
+### DONE — 2027-01-01 — Keep home intro on one line
+
+- **Home hero:** removed the `max-w-xl` cap from the intro paragraph so the
+  full sentence fits on one line at desktop widths; it still wraps on narrow
+  phones.
+- **Verified:** `next build`, `tsc --noEmit`, `eslint`, headless Chromium
+  desktop/mobile line-count check.
+
 ### DONE — 2027-01-01 — Enlarge navbar text and height
 
 - **Top bar:** height changed from `h-14` to `h-16`; nav links increased from

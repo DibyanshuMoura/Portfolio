@@ -64,7 +64,8 @@ ramx.in.
 
 ## 4. Spacing & Layout
 
-- Container: `container mx-auto max-w-2xl px-4` (`src/components/container.tsx`).
+- Container: `container mx-auto max-w-[45rem] px-4`
+  (`src/components/container.tsx`).
   The root font size stays 18 px (`html { font-size: 112.5% }`), so all
   rem-based type and spacing remain about 12.5% larger than the ramx.in base
   (16 px) while the content column is narrower.

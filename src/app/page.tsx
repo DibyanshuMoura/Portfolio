@@ -41,9 +41,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <p className="max-w-xl text-sm text-muted-foreground">
-                {site.intro}
-              </p>
+              <p className="text-sm text-muted-foreground">{site.intro}</p>
 
               <SocialLinks />
             </div>
